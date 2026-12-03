@@ -1,8 +1,6 @@
-#include <stdio.h>
-
+#include "lib.h"
 #include "chunk.h"
 #include "debug.h"
-#include "lib.h"
 
 void run(void) {
     Chunk chunk = Chunk_new();

@@ -3,7 +3,7 @@
 #include "memory.h"
 #include "value.h"
 
-ValueArray ValueArray_init(void) {
+ValueArray ValueArray_new(void) {
     return (ValueArray){
         .length = 0,
         .capacity = 0,

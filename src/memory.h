@@ -1,6 +1,8 @@
 #ifndef IRON_MEMORY_H
 #define IRON_MEMORY_H
 
+#include <stdlib.h>
+
 #define INIT_CAPACITY 8
 #define GROWTH_FACTOR 2
 

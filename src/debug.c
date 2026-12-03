@@ -24,7 +24,7 @@ void disassemble_chunk(Chunk *chunk, const char *name) {
 }
 
 size_t disassemble_instruction(Chunk *chunk, size_t offset) {
-    int count = printf("%04d ", offset);
+    int count = printf("%04d ", (int)offset);
     if (count < 0) {
         exit(EXIT_FAILURE);
     }
@@ -34,7 +34,7 @@ size_t disassemble_instruction(Chunk *chunk, size_t offset) {
     case OP_RETURN:
         return simple_instruction("OP_RETURN", offset);
     default:
-        count = printf("unknown opcode %d\n", offset);
+        count = printf("unknown opcode %d\n", (int)offset);
         if (count < 0) {
             exit(EXIT_FAILURE);
         }
