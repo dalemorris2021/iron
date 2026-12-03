@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include <stdlib.h>
 
 #include "memory.h"
@@ -25,4 +26,8 @@ void ValueArray_write(ValueArray *array, Value value) {
 
     array->values[array->length] = value;
     array->length++;
+}
+
+void Value_print(Value value) {
+    printf("%g", value);
 }

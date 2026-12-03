@@ -14,5 +14,6 @@ typedef struct {
 ValueArray ValueArray_new(void);
 void ValueArray_delete(ValueArray *array);
 void ValueArray_write(ValueArray *array, Value value);
+void Value_print(Value value);
 
 #endif // IRON_VALUE_H
